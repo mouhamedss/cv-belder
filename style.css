@@ -1,0 +1,99 @@
+/* Reset */
+* { box-sizing: border-box; margin:0; padding:0; }
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #1f1f2e;
+  color: #f0f0f0;
+  direction: rtl;
+}
+
+.app { display: flex; max-width: 1100px; margin: 40px auto; gap: 25px; flex-wrap: wrap; }
+
+.form {
+  width: 40%;
+  background: #2c2c3e;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Top bar */
+.top-bar { display: flex; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap; }
+.top-bar label { margin-bottom: 10px; }
+
+/* Input groups */
+.input-group { position: relative; margin-bottom: 12px; }
+.input-group i {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #10b981;
+}
+.input-group input, .input-group textarea {
+  width: 100%;
+  padding: 12px 12px 12px 35px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #3a3a4e;
+  color: #f0f0f0;
+}
+
+textarea { height: 80px; resize: none; }
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  border: none;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:nth-child(1) { background: #4f46e5; color:white; }
+button:nth-child(2) { background: #10b981; color:white; }
+button:hover { opacity:0.85; }
+
+/* Preview CV */
+.preview {
+  width: 55%;
+  background: #2c2c3e;
+  padding: 35px;
+  border-radius: 15px;
+  position: relative;
+  color: #f0f0f0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.preview:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,0.7); }
+
+.preview h1 { font-size: 32px; margin-bottom: 5px; }
+.preview h3 { color: #4f46e5; margin-bottom: 15px; }
+.preview h4 { margin-top: 20px; }
+.preview ul { padding-right: 20px; }
+.contact { margin-top: 20px; font-size: 14px; color: #ccc; }
+
+/* Template 2 */
+#cv.template2 { background:#232332; border-left:10px solid #4f46e5; padding:40px; border-radius:20px; }
+
+/* Template PRO */
+#cv.template3 { background:#1a1a2e; padding:40px; border-radius:25px; box-shadow:0 15px 40px rgba(0,0,0,0.6); }
+
+/* Watermark */
+#watermark { position:absolute; bottom:10px; right:10px; color:rgba(255,255,255,0.15); font-size:18px; font-weight:bold; }
+
+/* PRO Section */
+.pro-section { max-width:1100px; margin:30px auto; background:#2c2c3e; padding:25px; border-radius:15px; text-align:center; box-shadow:0 10px 25px rgba(0,0,0,0.5); }
+.pro-section h2 { color:#10b981; margin-bottom:12px; font-size:24px; }
+.pro-section p { color:#ccc; margin-bottom:15px; font-size:16px; }
+.pro-section button { background:#4f46e5; color:white; padding:12px 25px; font-size:16px; border-radius:8px; border:none; cursor:pointer; transition:0.2s; }
+.pro-section button:hover { opacity:0.85; }
+
+/* Responsive */
+@media(max-width:900px){ .app { flex-direction: column; } .form, .preview { width: 100%; } }

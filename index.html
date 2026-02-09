@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>CV Builder | أنشئ سيرتك الذاتية</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- الفورم -->
+  <div class="form">
+
+    <div class="top-bar">
+      <label>اختر القالب:
+        <select id="templateSelect">
+          <option value="1">القالب 1</option>
+          <option value="2">القالب 2</option>
+          <option value="3" class="pro">القالب Pro</option>
+        </select>
+      </label>
+
+      <label>اللغة:
+        <select id="langSelect">
+          <option value="ar">عربي</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+    </div>
+
+    <h2>بياناتك</h2>
+
+    <div class="input-group"><i class="fa fa-user"></i><input id="name" placeholder="الاسم الكامل"></div>
+    <div class="input-group"><i class="fa fa-briefcase"></i><input id="job" placeholder="المسمى الوظيفي"></div>
+    <div class="input-group"><i class="fa fa-envelope"></i><input id="email" placeholder="البريد الإلكتروني"></div>
+    <div class="input-group"><i class="fa fa-phone"></i><input id="phone" placeholder="رقم الهاتف"></div>
+
+    <div class="input-group"><i class="fa fa-info-circle"></i><textarea id="summary" placeholder="نبذة عنك"></textarea></div>
+    <div class="input-group"><i class="fa fa-star"></i><textarea id="skills" placeholder="المهارات (افصل بينها بفاصلة)"></textarea></div>
+
+    <label>اختر لون القالب (ميزة Pro فقط):
+      <input type="color" id="proColor" value="#4f46e5">
+    </label>
+
+    <button onclick="generateCV()">تحديث السيرة</button>
+    <button onclick="downloadPDF()">تحميل PDF</button>
+
+  </div>
+
+  <!-- عرض السيرة -->
+  <div class="preview" id="cv">
+    <h1 id="cv-name">اسمك هنا</h1>
+    <h3 id="cv-job">المسمى الوظيفي</h3>
+    <p id="cv-summary">نبذة مختصرة عنك ستظهر هنا.</p>
+    <h4>المهارات</h4>
+    <ul id="cv-skills"></ul>
+    <p class="contact">
+      <i class="fa fa-envelope"></i> <span id="cv-email"></span> |
+      <i class="fa fa-phone"></i> <span id="cv-phone"></span>
+    </p>
+    <p id="watermark">نسخة مجانية</p>
+  </div>
+
+</div>
+
+<!-- قسم الترويج للنسخة PRO -->
+<div class="pro-section">
+  <h2>🔥 ترقية إلى النسخة PRO</h2>
+  <p>تمتع بقوالب إضافية، إزالة العلامة المائية، ألوان مخصصة، وتحميل PDF بجودة عالية!</p>
+  <button onclick="activatePro()">تفعيل النسخة PRO</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
